@@ -1,0 +1,32 @@
+# H5_clean v2.0.01 initial-baseline review manifest
+#
+# Remote: https://github.com/jezljjq/H5_clean.git
+# Remote baseline: empty repository, 0 refs and 0 commits when inspected.
+# This workspace is the intended first formal source baseline.
+#
+# Foundation areas:
+#   AGENTS.md
+#   .gitignore
+#   configs/
+#   controllers/
+#   core/
+#   docs/
+#   models/
+#   protocol/
+#   services/
+#   workers/
+#   tests/
+#   app.py
+#   ui/
+#
+# v2.0.01 closeout focus:
+#   controllers/task_controller.py  - task/module event ownership and shutdown
+#   core/event_bus.py               - subscriber exception isolation
+#   tests/test_controllers.py       - event isolation and shutdown regression tests
+#   tests/test_architecture_core.py - EventBus failure regression tests
+#
+# Verification:
+#   python -m unittest discover -s tests -v  -> 44 tests, PASS
+#   python -m compileall .                    -> PASS
+#
+# The initial commit is reviewed with `git diff --cached` before creation.

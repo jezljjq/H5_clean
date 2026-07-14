@@ -1,0 +1,18 @@
+{
+  "window_width": 1280,
+  "window_height": 820,
+  "run_mode": "手动模式",
+  "layout": {
+    "window_width": 420,
+    "window_height": 760,
+    "window_count": 0,
+    "windows_per_row": 3,
+    "dynamic_scale_detection": true,
+    "speed_multiplier": 1.0
+  },
+  "available_run_modes": [
+    "手动模式",
+    "半自动模式",
+    "演练模式"
+  ]
+}

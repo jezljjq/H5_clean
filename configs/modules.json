@@ -1,0 +1,44 @@
+{
+  "modules": [
+    {
+      "module_id": "mock",
+      "display_name": "Mock Worker",
+      "execution_mode": "worker",
+      "enabled": true,
+      "entrypoint": "workers/mock_worker.py",
+      "capabilities": ["exercise", "heartbeat", "pause", "resume", "stop"]
+    },
+    {
+      "module_id": "launcher",
+      "display_name": "上号器",
+      "execution_mode": "worker",
+      "enabled": false,
+      "entrypoint": null,
+      "capabilities": ["login"]
+    },
+    {
+      "module_id": "syncer",
+      "display_name": "同步器",
+      "execution_mode": "worker",
+      "enabled": false,
+      "entrypoint": null,
+      "capabilities": ["window_sync"]
+    },
+    {
+      "module_id": "role_service",
+      "display_name": "角色信息服务",
+      "execution_mode": "http",
+      "enabled": false,
+      "entrypoint": null,
+      "capabilities": ["role_info"]
+    },
+    {
+      "module_id": "vision",
+      "display_name": "视觉推理",
+      "execution_mode": "worker",
+      "enabled": false,
+      "entrypoint": null,
+      "capabilities": ["detection"]
+    }
+  ]
+}
